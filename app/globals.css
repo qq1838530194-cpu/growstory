@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* GrowStory 品牌色：主色 #FF8F4E，背景 #FFF8F1 */
+    --background: 27 56% 96%;      /* #FFF8F1 暖米白 */
+    --foreground: 25 35% 24%;      /* 深暖棕 */
+
+    --card: 0 0% 100%;             /* 纯白卡片 */
+    --card-foreground: 25 35% 24%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 35% 24%;
+
+    --primary: 20 100% 65%;        /* #FF8F4E 暖橙 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 60% 93%;
+    --secondary-foreground: 25 35% 28%;
+
+    --muted: 30 40% 94%;
+    --muted-foreground: 25 15% 48%;
+
+    --accent: 33 100% 88%;         /* 淡橙黄 */
+    --accent-foreground: 25 35% 28%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 40% 90%;
+    --input: 30 40% 90%;
+    --ring: 20 100% 65%;
+
+    --radius: 1.25rem;             /* 更大的圆角，呼应绘本质感 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* 隐藏数字 input 的 spinner */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
